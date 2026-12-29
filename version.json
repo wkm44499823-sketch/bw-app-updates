@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/wkm44499823-sketch/bw-app-updates/releases/download/v1.0.6/app-release.apk",
-  "changelog": "거래명세서 수정할 수 있게 업데이트"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/wkm44499823-sketch/bw-app-updates/releases/download/v1.0.7/app-release.apk",
+  "changelog": "거래처관리 공금(2:1 버튼, 최근 3개월 내역, 잔액 수정) \n· 현금결제 공금 합산 \n· 발주 재고반영 시 공금 차감 \n· 재고이동 전체화면 일괄처리"
 }
