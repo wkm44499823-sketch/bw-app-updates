@@ -1,6 +1,6 @@
 {
   "versionCode": 9,
   "versionName": "1.0.8",
-  "apkUrl": "https://github.com/wkm44499823-sketch/bw-app-updates/releases/download/v1.0.7/app-release.apk",
+  "apkUrl": "https://github.com/wkm44499823-sketch/bw-app-updates/releases/download/v1.0.8/app-release.apk",
   "changelog": "판매등록시 재고차감 반영 안되는 부분 수정"
 }
